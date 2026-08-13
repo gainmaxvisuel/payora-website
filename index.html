@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payora — Votre carte Visa virtuelle internationale</title>
+  <meta name="description" content="Payora développe une solution fintech permettant aux utilisateurs d'accéder à des cartes Visa virtuelles pour leurs paiements internationaux en ligne.">
+  <style>
+    :root{--ink:#101828;--muted:#667085;--bg:#f8fafc;--card:#fff;--line:#e4e7ec;--accent:#6d5dfc;--accent2:#8b7cff;--dark:#0b1020}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:800;letter-spacing:-.04em}.logo span{color:var(--accent)}
+    .navlinks{display:flex;gap:28px;color:#475467;font-size:14px}.navlinks a:hover{color:var(--ink)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:13px 20px;font-weight:700;border:1px solid transparent;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white;box-shadow:0 8px 24px rgba(109,93,252,.24)}.btn-primary:hover{background:#5d4cf0}.btn-light{background:white;border-color:var(--line)}
+    .hero{padding:72px 0 92px;background:radial-gradient(circle at 80% 20%,#e7e3ff 0,transparent 34%),linear-gradient(180deg,#fff 0,#f8fafc 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}.eyebrow{display:inline-flex;padding:7px 11px;border-radius:999px;background:#eeecff;color:#5146b9;font-size:12px;font-weight:800;margin-bottom:18px}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.02;letter-spacing:-.055em;margin:0 0 22px}.hero p{font-size:19px;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.note{font-size:12px;color:#98a2b3;margin-top:15px}
+    .visual{position:relative;min-height:430px}.phone{width:290px;height:500px;background:#111827;border:8px solid #1f2937;border-radius:40px;position:absolute;right:25px;top:0;box-shadow:0 35px 80px rgba(16,24,40,.25);overflow:hidden}.screen{height:100%;background:linear-gradient(160deg,#f7f5ff,#fff);padding:25px 18px}.notch{width:95px;height:20px;background:#111827;border-radius:0 0 15px 15px;margin:-25px auto 24px}.balance{background:#6d5dfc;color:#fff;border-radius:20px;padding:20px}.balance small{opacity:.8}.balance strong{display:block;font-size:29px;margin-top:4px}.mini-card{margin-top:16px;height:145px;border-radius:18px;padding:18px;color:#fff;background:linear-gradient(135deg,#111827,#344054);display:flex;flex-direction:column;justify-content:space-between}.visa{font-size:19px;font-weight:800;text-align:right}.digits{letter-spacing:2px;font-size:13px}.tx{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:14px;font-size:12px;display:flex;justify-content:space-between}.badge{position:absolute;background:#fff;border:1px solid var(--line);box-shadow:0 16px 40px rgba(16,24,40,.12);padding:13px 16px;border-radius:15px;font-weight:700;font-size:13px}.badge.one{left:10px;top:90px}.badge.two{right:0;bottom:75px}
+    section{padding:90px 0}.section-head{max-width:680px;margin-bottom:42px}.section-head h2{font-size:40px;line-height:1.1;letter-spacing:-.04em;margin:0 0 14px}.section-head p{color:var(--muted);font-size:17px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}.icon{width:44px;height:44px;border-radius:13px;background:#eeecff;display:grid;place-items:center;color:#5146b9;font-weight:900;margin-bottom:20px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:15px}
+    .dark{background:var(--dark);color:white}.dark .section-head p{color:#b8c0d0}.dark .card{background:#131a2e;border-color:#29324a}.dark .card p{color:#b8c0d0}.dark .icon{background:#282342;color:#c9c3ff}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{padding:24px;border-top:2px solid #c9c3ff}.num{font-size:13px;color:#a9a1ff;font-weight:800}.step h3{margin:10px 0 6px}.step p{margin:0;color:#b8c0d0;font-size:14px}
+    .logos{display:flex;flex-wrap:wrap;gap:10px}.pill{padding:12px 16px;border:1px solid var(--line);background:white;border-radius:999px;font-weight:700;font-size:14px}
+    .cta{background:linear-gradient(135deg,#6d5dfc,#8b7cff);color:white;border-radius:28px;padding:52px;display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:38px;line-height:1.1;margin:0 0 10px;letter-spacing:-.04em}.cta p{margin:0;color:#eeeaff}.cta .btn{background:white;color:#5146b9}
+    footer{padding:34px 0;border-top:1px solid var(--line);background:#fff}.footer{display:flex;justify-content:space-between;gap:20px;color:#667085;font-size:13px}.legal{max-width:700px}
+    form{display:flex;gap:10px;max-width:550px}input{flex:1;padding:14px 15px;border:1px solid #d0d5dd;border-radius:12px;font:inherit}
+    @media(max-width:800px){.navlinks{display:none}.hero-grid{grid-template-columns:1fr}.visual{min-height:520px}.phone{right:50%;transform:translateX(50%)}.badge.one{left:0}.badge.two{right:0}.grid3,.steps{grid-template-columns:1fr}.cta{padding:32px;display:block}.cta .btn{margin-top:20px}.footer{display:block}.footer div+div{margin-top:15px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container"><nav>
+    <a class="logo" href="#">pay<span>ora</span></a>
+    <div class="navlinks"><a href="#solution">Solution</a><a href="#usage">Utilisations</a><a href="#how">Comment ça marche</a><a href="#security">Sécurité</a></div>
+    <a class="btn btn-primary" href="#waitlist">Rejoindre la liste</a>
+  </nav></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">FINTECH • BURKINA FASO</div>
+      <h1>Payez dans le monde. Depuis le Burkina.</h1>
+      <p>Payora développe une nouvelle façon d'accéder aux paiements internationaux : une carte Visa virtuelle, pensée pour les achats en ligne et les services numériques.</p>
+      <div class="actions"><a class="btn btn-primary" href="#waitlist">Rejoindre la liste d'attente</a><a class="btn btn-light" href="#solution">Découvrir Payora</a></div>
+      <div class="note">Produit en développement. Les cartes seront disponibles sous réserve des partenariats, autorisations et conditions applicables.</div>
+    </div>
+    <div class="visual" aria-label="Aperçu de l'application Payora">
+      <div class="badge one">✓ Contrôle depuis l'app</div>
+      <div class="phone"><div class="screen"><div class="notch"></div><div class="balance"><small>Solde disponible</small><strong>350 000 FCFA</strong></div><div class="mini-card"><div class="visa">VISA</div><div class="digits">•••• 4821</div><small>PAYORA • VIRTUAL</small></div><div class="tx"><span>Amazon</span><strong>- 78,40 USD</strong></div><div class="tx"><span>Alibaba</span><strong>- 120,00 USD</strong></div></div></div>
+      <div class="badge two">🌍 Paiements internationaux</div>
+    </div>
+  </div>
+</section>
+
+<section id="solution">
+  <div class="container">
+    <div class="section-head"><h2>Une carte. Plus de possibilités.</h2><p>Payora veut rendre les paiements internationaux plus accessibles aux particuliers, créateurs et entrepreneurs qui utilisent des services mondiaux.</p></div>
+    <div class="grid3">
+      <article class="card"><div class="icon">V</div><h3>Carte Visa virtuelle</h3><p>Une carte virtuelle conçue pour les paiements en ligne, sous réserve de l'acceptation du marchand et des règles de l'émetteur.</p></article>
+      <article class="card"><div class="icon">₣</div><h3>Depuis le FCFA</h3><p>Une expérience pensée pour les utilisateurs qui gèrent leur argent en FCFA et ont besoin de payer à l'international.</p></article>
+      <article class="card"><div class="icon">↗</div><h3>Contrôle simple</h3><p>Visualisez vos dépenses, gérez vos limites et suivez vos transactions depuis une seule application.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="usage" class="dark">
+  <div class="container">
+    <div class="section-head"><h2>Pour vos achats et services internationaux.</h2><p>Les usages ci-dessous représentent les cas d'usage que Payora souhaite cibler. L'acceptation réelle dépendra de chaque plateforme, du pays, du type de carte et des règles de paiement.</p></div>
+    <div class="logos"><div class="pill">Alibaba</div><div class="pill">Amazon</div><div class="pill">Temu</div><div class="pill">Pinduoduo</div><div class="pill">TikTok</div><div class="pill">Facebook / Meta</div><div class="pill">Instagram</div><div class="pill">WhatsApp</div><div class="pill">SaaS & services numériques</div></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container">
+    <div class="section-head"><h2>Simple à comprendre.</h2><p>Notre objectif est de rendre le parcours aussi clair que possible.</p></div>
+    <div class="steps">
+      <div class="card"><div class="icon">01</div><h3>Créer un compte</h3><p>Inscription avec les informations nécessaires à l'ouverture du compte.</p></div>
+      <div class="card"><div class="icon">02</div><h3>Vérifier son identité</h3><p>Un processus KYC adapté aux exigences réglementaires et au partenaire d'émission.</p></div>
+      <div class="card"><div class="icon">03</div><h3>Alimenter son compte</h3><p>Déposer des fonds via les moyens de financement qui seront disponibles au lancement.</p></div>
+      <div class="card"><div class="icon">04</div><h3>Payer en ligne</h3><p>Utiliser la carte Visa virtuelle selon les limites et conditions applicables.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="security" class="dark">
+  <div class="container">
+    <div class="section-head"><h2>Sécurité et conformité au cœur du produit.</h2><p>Payora est conçu pour travailler avec des partenaires financiers et d'émission conformes au cadre applicable. Les fonctionnalités finales dépendront des partenaires retenus et des autorisations nécessaires.</p></div>
+    <div class="grid3">
+      <article class="card"><div class="icon">K</div><h3>KYC & AML</h3><p>Vérification de l'identité et contrôles adaptés aux exigences réglementaires.</p></article>
+      <article class="card"><div class="icon">🔒</div><h3>Protection du compte</h3><p>Authentification forte, contrôle des accès et suivi des opérations.</p></article>
+      <article class="card"><div class="icon">↯</div><h3>Suivi des transactions</h3><p>Historique clair et notifications pour aider l'utilisateur à garder le contrôle.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="waitlist">
+  <div class="container">
+    <div class="cta">
+      <div><h2>Payora arrive bientôt.</h2><p>Inscrivez-vous pour suivre le lancement et recevoir les premières informations.</p></div>
+      <form onsubmit="event.preventDefault(); alert('Merci ! Votre intérêt pour Payora a bien été enregistré.');">
+        <input type="email" required placeholder="Votre adresse email" aria-label="Adresse email">
+        <button class="btn" type="submit">Je m'inscris</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer">
+    <div><strong>payora</strong><br>© 2026 Payora. Tous droits réservés.</div>
+    <div class="legal">Payora est un produit en développement. La disponibilité des cartes, des services et des moyens de financement dépendra des partenaires, des autorisations réglementaires et des conditions applicables dans chaque marché.</div>
+  </div>
+</footer>
+</body>
+</html>
